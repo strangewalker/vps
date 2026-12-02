@@ -4,6 +4,7 @@
 
 Bash
 curl -fsSL https://raw.githubusercontent.com/strangewalker/vps/refs/heads/main/vps.sh -o /usr/local/bin/vps && chmod +x /usr/local/bin/vps && vps
+
 📖 命令说明与原理解析
 curl -fsSL ... -o /usr/local/bin/vps
 从 GitHub 仓库下载最新的脚本源码，并保存到系统全局命令目录 /usr/local/bin/，同时重命名为简洁的 vps。
